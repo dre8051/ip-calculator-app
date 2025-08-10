@@ -1,0 +1,13 @@
+{
+  "name": "ip-calculator",
+  "version": "1.0.0",
+  "description": "IP address calculator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "ip-address": "^8.1.0"
+  }
+}
